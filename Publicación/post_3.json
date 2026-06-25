@@ -1,0 +1,16 @@
+{
+  "usuario": "Mariana",
+  "contenido": "¡Por fin fui a ver la nueva película al cine! Me encantó la experiencia.",
+  "fecha": "2026-06-25",
+  "likes": 25,
+  "comentarios": [
+    {
+      "usuario": "Juan",
+      "mensaje": "¡Qué padre! ¿Cuál viste? He querido ir al Cinépolis esta semana."
+    },
+    {
+      "usuario": "Ana",
+      "mensaje": "Yo también quiero ir, ¡avísame para la próxima y armamos grupo!"
+    }
+  ]
+}

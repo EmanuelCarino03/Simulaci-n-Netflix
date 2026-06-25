@@ -1,0 +1,16 @@
+{
+  "usuario": "Ana",
+  "contenido": "¡Mi primer día en el curso de Java!",
+  "fecha": "2026-06-25",
+  "likes": 10,
+  "comentarios": [
+    {
+      "usuario": "Juan",
+      "mensaje": "¡Bienvenida al grupo, Ana!"
+    },
+    {
+      "usuario": "Pedro",
+      "mensaje": "¡Mucho éxito!"
+    }
+  ]
+}

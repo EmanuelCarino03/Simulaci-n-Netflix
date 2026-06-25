@@ -1,0 +1,16 @@
+{
+  "usuario": "Pedro",
+  "contenido": "Hoy no me siento muy bien, me enfermé horrible del estómago...",
+  "fecha": "2026-06-25",
+  "likes": 3,
+  "comentarios": [
+    {
+      "usuario": "Ana",
+      "mensaje": "¡Ay no, Pedro! Cuídate mucho y toma un té de manzanilla. ¡Recupérate pronto!"
+    },
+    {
+      "usuario": "Juan",
+      "mensaje": "Qué mala onda, amigo. Descansa hoy, nosotros te pasamos los apuntes de la clase si los necesitas."
+    }
+  ]
+}
